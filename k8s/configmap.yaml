@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: ecommerce
+data:
+  AWS_REGION: "us-east-1"
+  USERS_TABLE: "users"
+  ORDERS_TABLE: "orders"
+  ORDER_SERVICE_URL: "http://order-service:3002"
+  # Replace with your actual SQS queue URL
+  SQS_QUEUE_URL: "REPLACE_WITH_YOUR_SQS_QUEUE_URL"
